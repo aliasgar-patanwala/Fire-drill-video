@@ -1,0 +1,13 @@
+node_modules/
+*.mp4
+*.wav
+build/timeline.json
+build/segs.txt
+build/*.log
+build/video_v*.html
+clips/dl/
+clips/*/
+!clips/list.txt
+clips/clips.js
+maps/*
+!maps/.gitkeep
