@@ -11,3 +11,4 @@ clips/*/
 clips/clips.js
 maps/*
 !maps/.gitkeep
+!video/*.mp4

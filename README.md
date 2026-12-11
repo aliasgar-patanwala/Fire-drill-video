@@ -2,7 +2,12 @@
 
 A 4-minute educational video for students in Years 3–13. It explains why fire drills matter and answers the questions students ask, such as why they can't take their bag, run, or use the lift.
 
-**Download the video:** see the [Releases](../../releases) page. The MP4 files are too large to keep in the repository.
+**Download the video** (stored with Git LFS):
+
+* [`video/Fire_Drill_Video.mp4`](video/Fire_Drill_Video.mp4): full quality, 1080p, for projectors and archiving.
+* [`video/Fire_Drill_Video_small.mp4`](video/Fire_Drill_Video_small.mp4): a smaller copy for sharing.
+
+On GitHub, open the file and click **Download raw file**.
 
 * **Handoff notes, status and next steps:** [HANDOFF.md](HANDOFF.md)
 * **Voiceover script, timed to each slide:** [Voiceover_Script.md](Voiceover_Script.md)
